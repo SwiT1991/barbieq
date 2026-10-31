@@ -1,3 +1,4 @@
+@font-face{font-family:"Gan CLM";src:url("fonts/ganclm_bold-webfont.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
 :root{
   --pink:#c2185b; --pink-dark:#8e0f43; --pink-soft:#fde4ee; --pink-line:#f5bcd3;
   --bg:#fff5f9; --card:#ffffff; --text:#2b0d1c; --muted:#6b4257;
@@ -7,7 +8,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;font-size:calc(16px * var(--scale,1))}
-body{font-family:"Rubik",system-ui,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+body{font-family:"Gan CLM","Rubik",system-ui,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
 img,svg{display:block}
 a{color:inherit}
 ul{list-style:none}
@@ -165,3 +166,11 @@ dialog ul{list-style:disc;padding-right:20px}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .js .reveal{opacity:1;transform:none}
 }
+
+/* חדר הזמנת עיצוב */
+.order-room{margin:28px auto 0;max-width:520px;background:var(--bg);border:2px dashed var(--pink-line);border-radius:22px;padding:22px 24px;text-align:right}
+.order-room h3{color:var(--pink);font-size:1.3rem;margin-bottom:6px}
+.contact-card .order-room p{margin-bottom:12px;color:var(--text)}
+.order-steps{list-style:none;counter-reset:st;display:grid;gap:8px;padding:0}
+.order-steps li{counter-increment:st;display:flex;align-items:center;gap:10px;font-weight:700}
+.order-steps li::before{content:counter(st);flex:0 0 30px;height:30px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;font-size:.95rem}

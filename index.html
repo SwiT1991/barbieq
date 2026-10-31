@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>BarbieQ | עיצובים ללייב – OBS ו-TikTok LIVE Studio</title>
 <meta name="description" content="BarbieQ – עיצובים מקצועיים ללייב: רקעים, לוגו, אווטאר, מסגרות, מסכי מתנה וסרטוני התראות מונפשים ל-OBS ול-TikTok LIVE Studio.">
@@ -18,6 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap">
+<link rel="preload" href="fonts/ganclm_bold-webfont.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script src="main.js" defer></script>
 </head>
@@ -48,7 +49,7 @@
     <p class="eyebrow reveal">✨ עיצובים ללייב שבולטים במסך</p>
     <h1 id="hero-title" class="reveal">
       <span class="gradient-text">BarbieQ</span><br>
-      עיצובים שמדליקים את הלייב שלך
+      עיצובי לייב בהתאמה אישית
     </h1>
     <p class="lead reveal">רקעים, לוגו, אווטאר, מסגרות, מסכי מתנה וסרטוני התראות מונפשים – מותאמים במיוחד לסטרימרים.</p>
     <ul class="chips reveal" aria-label="פלטפורמות נתמכות">
@@ -57,11 +58,6 @@
     </ul>
     <div class="hero-actions reveal">
       <a class="btn btn-primary" href="#packages">לחבילות</a>
-      <a class="btn btn-discord js-discord" href="https://discord.gg/vT4KQmUske" target="_blank" rel="noopener noreferrer">
-        <svg class="discord-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18.2 18.2 0 0 0-5.5 0L8.6 3a19.5 19.5 0 0 0-4.9 1.4C.6 9 0 13.6.3 18.1a19.8 19.8 0 0 0 6 3l1.3-2a12.8 12.8 0 0 1-2-1l.5-.4a14.1 14.1 0 0 0 11.9 0l.5.4c-.6.4-1.3.7-2 1l1.3 2a19.7 19.7 0 0 0 6-3c.4-5.2-.8-9.8-3.5-13.7ZM8.5 15.4c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Zm7 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Z"/></svg>
-        <span>דברו איתי בדיסקורד</span>
-        <span class="sr-only">(נפתח בחלון חדש)</span>
-      </a>
     </div>
     <div class="hero-visual reveal" aria-hidden="true">
       <div class="screen">
@@ -99,7 +95,7 @@
         <ul class="checks">
           <li>רקע לייב</li><li>לוגו שם</li><li>מסגרת ללייב</li>
         </ul>
-        <a class="btn btn-outline js-discord" href="https://discord.gg/vT4KQmUske" target="_blank" rel="noopener noreferrer">להזמנה<span class="sr-only"> של חבילת בסיס בדיסקורד (נפתח בחלון חדש)</span></a>
+        <a class="btn btn-outline" href="#contact">להזמנה<span class="sr-only"> של חבילת בסיס</span></a>
       </article>
       <article class="pkg pkg-featured reveal" aria-labelledby="pkg2">
         <p class="badge">הכי משתלמת</p>
@@ -108,7 +104,7 @@
         <ul class="checks">
           <li>רקע לייב</li><li>לוגו שם</li><li>מסך המתנה</li><li>מסגרת ללייב</li><li>דמות אווטאר</li>
         </ul>
-        <a class="btn btn-light js-discord" href="https://discord.gg/vT4KQmUske" target="_blank" rel="noopener noreferrer">להזמנה<span class="sr-only"> של חבילת אמצע בדיסקורד (נפתח בחלון חדש)</span></a>
+        <a class="btn btn-light" href="#contact">להזמנה<span class="sr-only"> של חבילת אמצע</span></a>
       </article>
       <article class="pkg reveal" aria-labelledby="pkg3">
         <h3 id="pkg3">חבילה מלאה</h3>
@@ -116,7 +112,7 @@
         <ul class="checks">
           <li>רקע לייב</li><li>לוגו שם</li><li>מסך המתנה</li><li>מסגרת ללייב</li><li>דמות אווטאר</li><li>סרטון AI</li><li>סרטוני התראות מונפשים (לייקים · מתנות · עוקבים)</li>
         </ul>
-        <a class="btn btn-outline js-discord" href="https://discord.gg/vT4KQmUske" target="_blank" rel="noopener noreferrer">להזמנה<span class="sr-only"> של החבילה המלאה בדיסקורד (נפתח בחלון חדש)</span></a>
+        <a class="btn btn-outline" href="#contact">להזמנה<span class="sr-only"> של החבילה המלאה</span></a>
       </article>
     </div>
   </section>
@@ -135,12 +131,21 @@
   <section id="contact" class="section contact" aria-labelledby="contact-title">
     <div class="contact-card reveal">
       <h2 id="contact-title">מוכנים ללייב הבא? ✨</h2>
-      <p>שלחו לי הודעה בדיסקורד עם מה שאתם צריכים ונתחיל לעצב.</p>
+      <p>כל ההזמנות מתבצעות דרך שרת הדיסקורד שלנו.</p>
       <a class="btn btn-discord btn-lg js-discord" href="https://discord.gg/vT4KQmUske" target="_blank" rel="noopener noreferrer">
         <svg class="discord-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18.2 18.2 0 0 0-5.5 0L8.6 3a19.5 19.5 0 0 0-4.9 1.4C.6 9 0 13.6.3 18.1a19.8 19.8 0 0 0 6 3l1.3-2a12.8 12.8 0 0 1-2-1l.5-.4a14.1 14.1 0 0 0 11.9 0l.5.4c-.6.4-1.3.7-2 1l1.3 2a19.7 19.7 0 0 0 6-3c.4-5.2-.8-9.8-3.5-13.7ZM8.5 15.4c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Zm7 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Z"/></svg>
-        <span>הצטרפו לדיסקורד ושלחו הודעה</span>
+        <span>הצטרפו לשרת הדיסקורד</span>
         <span class="sr-only">(נפתח בחלון חדש)</span>
       </a>
+      <div class="order-room">
+        <h3>📝 איך מזמינים?</h3>
+        <p>בשרת יש חדר מיוחד <strong>להזמנת עיצוב</strong> עם טופס מסודר – ממלאים בו את הפרטים ואת מה שתרצו, ואני חוזרת אליכם עם כל השאר.</p>
+        <ol class="order-steps">
+          <li>הצטרפו לשרת הדיסקורד</li>
+          <li>היכנסו לחדר הזמנת העיצוב</li>
+          <li>מלאו את הטופס ושלחו</li>
+        </ol>
+      </div>
     </div>
   </section>
 </main>
@@ -155,11 +160,6 @@
     <button type="button" class="link-btn" data-open="dlg-privacy">מדיניות פרטיות</button>
   </p>
 </footer>
-
-<!-- כפתור דיסקורד צף -->
-<a class="discord-fab js-discord" href="https://discord.gg/vT4KQmUske" target="_blank" rel="noopener noreferrer" aria-label="יצירת קשר בדיסקורד (נפתח בחלון חדש)">
-  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18.2 18.2 0 0 0-5.5 0L8.6 3a19.5 19.5 0 0 0-4.9 1.4C.6 9 0 13.6.3 18.1a19.8 19.8 0 0 0 6 3l1.3-2a12.8 12.8 0 0 1-2-1l.5-.4a14.1 14.1 0 0 0 11.9 0l.5.4c-.6.4-1.3.7-2 1l1.3 2a19.7 19.7 0 0 0 6-3c.4-5.2-.8-9.8-3.5-13.7ZM8.5 15.4c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Zm7 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Z"/></svg>
-</a>
 
 <!-- תפריט נגישות -->
 <button class="a11y-fab" type="button" aria-expanded="false" aria-controls="a11y-panel" aria-label="תפריט נגישות">
@@ -213,7 +213,7 @@
   <h2 id="dlg-privacy-t">מדיניות פרטיות</h2>
   <p>האתר אינו אוסף מידע אישי, אינו כולל טפסים ואינו משתמש בעוגיות מעקב או פרסום.</p>
   <p>הגדרות הנגישות שבחרתם נשמרות בדפדפן שלכם בלבד, כדי שיישארו בביקור הבא.</p>
-  <p>הגופנים נטענים משירות Google Fonts. יצירת קשר נעשית דרך Discord, בכפוף למדיניות הפרטיות של Discord.</p>
+  <p>הגופן הראשי מאוחסן באתר עצמו, וגופן משלים נטען משירות Google Fonts. יצירת קשר נעשית דרך Discord, בכפוף למדיניות הפרטיות של Discord.</p>
   <button type="button" class="btn btn-primary" data-close>סגירה</button>
 </dialog>
 
