@@ -174,3 +174,17 @@ dialog ul{list-style:disc;padding-right:20px}
 .order-steps{list-style:none;counter-reset:st;display:grid;gap:8px;padding:0}
 .order-steps li{counter-increment:st;display:flex;align-items:center;gap:10px;font-weight:700}
 .order-steps li::before{content:counter(st);flex:0 0 30px;height:30px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;font-size:.95rem}
+
+/* רקע תלת־ממדי (scene.js): לבבות, יהלומים וכוכבים שעולים כמו מתנות בלייב, וטבעת תאורה מאחורי מסך הלייב */
+canvas.gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.has-gl .hero{perspective:1400px}
+.has-gl .hero-visual{will-change:transform}
+@media(max-width:860px){canvas.gl{opacity:.55}}
+html.a11y-contrast canvas.gl{display:none}
+/* היפוך צבעים וגווני אפור מתפריט הנגישות */
+html.a11y-invert,html.a11y-gray{background:var(--bg)}
+html.a11y-invert body,html.a11y-gray body{background:transparent}
+html.a11y-gray{filter:grayscale(1)}
+html.a11y-invert{filter:invert(1) hue-rotate(180deg)}
+html.a11y-invert.a11y-gray{filter:invert(1) hue-rotate(180deg) grayscale(1)}
+.a11y-panel{max-height:calc(100vh - 110px);overflow:auto}

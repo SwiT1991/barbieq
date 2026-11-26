@@ -62,18 +62,20 @@
 
   // ===== תפריט נגישות =====
   var KEY = 'barbieq-a11y';
-  var state = { scale: 1, contrast: false, motion: false, links: false, readable: false };
+  var state = { scale: 1, contrast: false, invert: false, gray: false, motion: false, links: false, readable: false };
   try {
     var saved = JSON.parse(localStorage.getItem(KEY) || '{}');
     if (saved && typeof saved === 'object') {
       if (typeof saved.scale === 'number' && saved.scale >= 0.8 && saved.scale <= 1.6) state.scale = saved.scale;
-      ['contrast', 'motion', 'links', 'readable'].forEach(function (k) { state[k] = saved[k] === true; });
+      ['contrast', 'invert', 'gray', 'motion', 'links', 'readable'].forEach(function (k) { state[k] = saved[k] === true; });
     }
   } catch (e) { /* אחסון לא זמין */ }
 
   function apply() {
     root.style.setProperty('--scale', state.scale);
     root.classList.toggle('a11y-contrast', state.contrast);
+    root.classList.toggle('a11y-invert', state.invert);
+    root.classList.toggle('a11y-gray', state.gray);
     root.classList.toggle('a11y-nomotion', state.motion);
     root.classList.toggle('a11y-links', state.links);
     root.classList.toggle('a11y-readable', state.readable);
@@ -103,7 +105,7 @@
       var a = b.dataset.a11y;
       if (a === 'font-up') state.scale = Math.min(1.6, +(state.scale + 0.1).toFixed(2));
       else if (a === 'font-down') state.scale = Math.max(0.8, +(state.scale - 0.1).toFixed(2));
-      else if (a === 'reset') state = { scale: 1, contrast: false, motion: false, links: false, readable: false };
+      else if (a === 'reset') state = { scale: 1, contrast: false, invert: false, gray: false, motion: false, links: false, readable: false };
       else if (a in state) state[a] = !state[a];
       apply();
     });
