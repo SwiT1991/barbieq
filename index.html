@@ -20,7 +20,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap">
 <link rel="preload" href="fonts/ganclm_bold-webfont.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="consent.css">
 <script src="main.js" defer></script>
+<script src="consent.js" data-key="barbieq" data-policies="policies.html" defer></script>
 <script type="module" src="scene.js"></script>
 </head>
 <body>
@@ -156,9 +158,15 @@
   <p class="footer-links">
     <button type="button" class="link-btn" data-open="dlg-a11y">הצהרת נגישות</button>
     <span aria-hidden="true">·</span>
-    <button type="button" class="link-btn" data-open="dlg-terms">תנאי שימוש</button>
+    <a class="link-btn" href="policies.html#terms">תנאי שימוש</a>
     <span aria-hidden="true">·</span>
-    <button type="button" class="link-btn" data-open="dlg-privacy">מדיניות פרטיות</button>
+    <a class="link-btn" href="policies.html#privacy">מדיניות פרטיות</a>
+    <span aria-hidden="true">·</span>
+    <a class="link-btn" href="policies.html#cookies">מדיניות עוגיות</a>
+    <span aria-hidden="true">·</span>
+    <a class="link-btn" href="policies.html#refunds">ביטולים והחזרים</a>
+    <span aria-hidden="true">·</span>
+    <a class="link-btn" href="policies.html#business">פרטי העסק</a>
   </p>
 </footer>
 
@@ -199,26 +207,7 @@
   <button type="button" class="btn btn-primary" data-close>סגירה</button>
 </dialog>
 
-<dialog id="dlg-terms" aria-labelledby="dlg-terms-t">
-  <h2 id="dlg-terms-t">תנאי שימוש ותנאי הזמנה</h2>
-  <ul>
-    <li>המחירים באתר בשקלים חדשים וכוללים זמן עבודה. בקשות מיוחדות יתומחרו בנפרד.</li>
-    <li>תחילת העבודה מותנית בתשלום מקדמה של 50%. היתרה תשולם לפני מסירת הקבצים הסופיים.</li>
-    <li>זמן האספקה משתנה לפי עומס ההזמנות, וההזמנות מטופלות לפי סדר קבלתן.</li>
-    <li>לאחר מסירת הקבצים ניתנת ללקוח רשות שימוש אישית בעיצובים ללייב וברשתות. אין למכור או להפיץ את העיצובים כמוצר.</li>
-    <li>ביטול עסקה ייעשה בהתאם לחוק הגנת הצרכן, התשמ״א-1981. ככל שהחלה עבודה בהתאמה אישית, המקדמה תשמש לכיסוי העבודה שבוצעה.</li>
-    <li>העיצובים שנוצרו עשויים להיות מוצגים בתיק העבודות, אלא אם הלקוח ביקש אחרת.</li>
-  </ul>
-  <button type="button" class="btn btn-primary" data-close>סגירה</button>
-</dialog>
 
-<dialog id="dlg-privacy" aria-labelledby="dlg-privacy-t">
-  <h2 id="dlg-privacy-t">מדיניות פרטיות</h2>
-  <p>האתר אינו אוסף מידע אישי, אינו כולל טפסים ואינו משתמש בעוגיות מעקב או פרסום.</p>
-  <p>הגדרות הנגישות שבחרתם נשמרות בדפדפן שלכם בלבד, כדי שיישארו בביקור הבא.</p>
-  <p>הגופן הראשי מאוחסן באתר עצמו, וגופן משלים נטען משירות Google Fonts. יצירת קשר נעשית דרך Discord, בכפוף למדיניות הפרטיות של Discord.</p>
-  <button type="button" class="btn btn-primary" data-close>סגירה</button>
-</dialog>
 
 <noscript><p class="noscript">האתר פועל גם ללא JavaScript, אך חלק מהאנימציות ותפריט הנגישות דורשים אותו.</p></noscript>
 </body>
